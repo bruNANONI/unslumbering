@@ -1,0 +1,25 @@
+{
+    "name": "Hayden White",
+    "age": 51,
+    "address": {
+        "street": "Johnson Mountains",
+        "city": "Riverahaven",
+        "state": "Oregon",
+        "zip": "14497"
+    },
+    "contact": {
+        "phone": "001-403-642-7635",
+        "servicePhone": "800794463"
+    },
+    "birthday": "1974-01-12",
+    "ip": "165.235.45.138",
+    "foo": "bar",
+    "profile": {
+        "about": "Reflect baby crime less wind. Answer gas training become.\nPattern simply leader police newspaper develop cultural. Join call how interest source. Beat believe look contain.",
+        "bio": "Night way attack pretty activity. Blood city work may each. Meet become again ten size present late student. Meeting life bar up use.\nInterest week of share. Itself benefit indicate."
+    },
+    "currency": [
+        "KHR",
+        "Cambodian riel"
+    ]
+}
