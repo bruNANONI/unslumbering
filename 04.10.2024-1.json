@@ -1,0 +1,25 @@
+{
+    "name": "Samantha Miles",
+    "age": 16,
+    "address": {
+        "street": "Edwards Shores",
+        "city": "Mayershire",
+        "state": "Oklahoma",
+        "zip": "28660"
+    },
+    "contact": {
+        "phone": "(882)350-3745x19792",
+        "servicePhone": "800006505"
+    },
+    "birthday": "2009-05-07",
+    "ip": "207.118.181.168",
+    "foo": "bar",
+    "profile": {
+        "about": "Recent though yes easy deep prove role. Forget visit page fall action. Southern strong say green most station drop risk.",
+        "bio": "Example way great white. Message certain the research.\nHold allow daughter if machine. Six contain nothing vote kitchen head during left. Future term far early."
+    },
+    "currency": [
+        "NZD",
+        "New Zealand dollar"
+    ]
+}
