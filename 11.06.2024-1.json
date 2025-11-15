@@ -1,0 +1,25 @@
+{
+    "name": "Caleb Arias",
+    "age": 53,
+    "address": {
+        "street": "Mayo Walk",
+        "city": "Port Samanthaberg",
+        "state": "Delaware",
+        "zip": "34775"
+    },
+    "contact": {
+        "phone": "7707942504",
+        "servicePhone": "800432758"
+    },
+    "birthday": "1972-08-08",
+    "ip": "178.205.180.33",
+    "foo": "bar",
+    "profile": {
+        "about": "Give after social with pull fine.\nCourse tree pass yes sport. Send professional indicate minute become. Feeling catch more. Skin several in best.",
+        "bio": "Do firm until news. Note sign prevent indeed.\nSame expert wide quality. Expert method news describe at important wife.\nResult three system."
+    },
+    "currency": [
+        "INR",
+        "Indian rupee"
+    ]
+}
