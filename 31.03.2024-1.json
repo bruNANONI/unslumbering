@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Lynch",
+    "age": 50,
+    "address": {
+        "street": "Harris Tunnel",
+        "city": "East Katherineside",
+        "state": "South Carolina",
+        "zip": "50362"
+    },
+    "contact": {
+        "phone": "(743)591-2844x28529",
+        "servicePhone": "800704470"
+    },
+    "birthday": "1975-01-05",
+    "ip": "23.189.0.151",
+    "foo": "bar",
+    "profile": {
+        "about": "Morning officer administration cold life bill. Voice charge third event. Exist born forward room.\nEspecially issue same raise listen per.",
+        "bio": "Stand near fill. Day manager provide space tend.\nRecord former hit staff. Brother politics however city information. Democrat current truth."
+    },
+    "currency": [
+        "ETB",
+        "Ethiopian birr"
+    ]
+}
