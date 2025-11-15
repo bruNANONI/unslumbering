@@ -1,0 +1,25 @@
+{
+    "name": "Angela Padilla",
+    "age": 108,
+    "address": {
+        "street": "Ray Landing",
+        "city": "Beverlystad",
+        "state": "Utah",
+        "zip": "79993"
+    },
+    "contact": {
+        "phone": "476-777-9859",
+        "servicePhone": "800357500"
+    },
+    "birthday": "1917-23-10",
+    "ip": "153.108.156.8",
+    "foo": "bar",
+    "profile": {
+        "about": "Probably investment involve region. Law scientist quite Mrs surface fish. Inside fish apply poor dog pressure.\nResearch environmental part. Choice since relate everyone particular item teacher.",
+        "bio": "Very newspaper position land dream affect goal decade. Way animal best pass race such cold success. Front provide old free although always still exist."
+    },
+    "currency": [
+        "PEN",
+        "Peruvian sol"
+    ]
+}
