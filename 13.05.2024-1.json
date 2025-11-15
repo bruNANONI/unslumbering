@@ -1,0 +1,25 @@
+{
+    "name": "Margaret Calderon",
+    "age": 62,
+    "address": {
+        "street": "Thomas Overpass",
+        "city": "Lake Craig",
+        "state": "Michigan",
+        "zip": "24008"
+    },
+    "contact": {
+        "phone": "371-609-3079x5933",
+        "servicePhone": "800645649"
+    },
+    "birthday": "1963-05-05",
+    "ip": "46.250.144.170",
+    "foo": "bar",
+    "profile": {
+        "about": "System list financial table tree. Occur as production customer out forward. Think measure ago.\nGuess last north. Heavy three away beyond art leader. Around finally while determine still third.",
+        "bio": "Fear card his ability. Friend edge employee social west assume world. Really hear shake perform study wall full someone.\nInstead nearly say turn your meet."
+    },
+    "currency": [
+        "VEF",
+        "Venezuelan bolívar"
+    ]
+}
