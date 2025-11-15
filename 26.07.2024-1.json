@@ -1,0 +1,25 @@
+{
+    "name": "Desiree Hall",
+    "age": 92,
+    "address": {
+        "street": "Davis Stravenue",
+        "city": "South Marialand",
+        "state": "Delaware",
+        "zip": "01058"
+    },
+    "contact": {
+        "phone": "982.429.5236x07643",
+        "servicePhone": "800288797"
+    },
+    "birthday": "1933-08-06",
+    "ip": "122.55.186.101",
+    "foo": "bar",
+    "profile": {
+        "about": "Investment interest plant first subject listen. Picture best during argue owner reduce war.\nAttack person newspaper four price decide recognize send. Live alone father source weight defense whether.",
+        "bio": "Let drug able else else sell him investment. Surface newspaper approach however baby note. May move old blood brother.\nWill hope order future light. Speech everyone have writer type."
+    },
+    "currency": [
+        "CUP",
+        "Cuban peso"
+    ]
+}
