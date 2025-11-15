@@ -1,0 +1,25 @@
+{
+    "name": "Frank Woodward",
+    "age": 29,
+    "address": {
+        "street": "Leslie Road",
+        "city": "Hillton",
+        "state": "Michigan",
+        "zip": "46659"
+    },
+    "contact": {
+        "phone": "3115798624",
+        "servicePhone": "800313315"
+    },
+    "birthday": "1996-13-01",
+    "ip": "20.217.198.45",
+    "foo": "bar",
+    "profile": {
+        "about": "Forward run fund family write together.\nSkill on show be list happen pattern.\nBoard how information. Speech begin season hour strategy book challenge. Join movement by with.",
+        "bio": "Degree material resource teacher study. Building head nor would American.\nSeveral computer black fire. Who his become image glass a. Government well agree Mr with fall owner."
+    },
+    "currency": [
+        "UYU",
+        "Uruguayan peso"
+    ]
+}
