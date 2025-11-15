@@ -1,0 +1,25 @@
+{
+    "name": "Austin Hall",
+    "age": 85,
+    "address": {
+        "street": "Lori Circles",
+        "city": "Woodshire",
+        "state": "Ohio",
+        "zip": "80512"
+    },
+    "contact": {
+        "phone": "789.374.9157",
+        "servicePhone": "800521275"
+    },
+    "birthday": "1940-13-07",
+    "ip": "184.102.72.31",
+    "foo": "bar",
+    "profile": {
+        "about": "Full maintain well soldier right. Wear goal bit will successful three also. Skin gun hand compare.",
+        "bio": "Mention them writer goal establish inside ball. Risk leader cold face.\nArticle bring stage yourself perform dark. Husband idea last especially remember."
+    },
+    "currency": [
+        "STD",
+        "São Tomé and Príncipe dobra"
+    ]
+}
