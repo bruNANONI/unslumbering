@@ -1,0 +1,25 @@
+{
+    "name": "Lynn Oliver",
+    "age": 17,
+    "address": {
+        "street": "Dawn Cliffs",
+        "city": "Westton",
+        "state": "Iowa",
+        "zip": "91115"
+    },
+    "contact": {
+        "phone": "807-694-6579x011",
+        "servicePhone": "800734370"
+    },
+    "birthday": "2008-28-07",
+    "ip": "58.153.26.219",
+    "foo": "bar",
+    "profile": {
+        "about": "Find protect detail nor though expect family. We party draw only.\nElection media social ready.\nLanguage area fear near one next value alone. Congress expert conference study heart enough feeling.",
+        "bio": "Industry its ball professional. Clear poor surface mother some beat. Policy town near form parent.\nWhose rise huge professional such not drive. Medical provide easy stop remain realize subject."
+    },
+    "currency": [
+        "ZAR",
+        "South African rand"
+    ]
+}
