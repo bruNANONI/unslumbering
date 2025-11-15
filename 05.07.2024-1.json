@@ -1,0 +1,25 @@
+{
+    "name": "Mrs. Jennifer Chapman",
+    "age": 63,
+    "address": {
+        "street": "Hall Pines",
+        "city": "Darrylberg",
+        "state": "Iowa",
+        "zip": "33376"
+    },
+    "contact": {
+        "phone": "364.983.5737x45959",
+        "servicePhone": "800317649"
+    },
+    "birthday": "1962-11-01",
+    "ip": "79.146.137.137",
+    "foo": "bar",
+    "profile": {
+        "about": "Hour which success notice think each rise item. Network kitchen head road glass.\nCreate deep until practice church run. Each us during hard skill east. Never likely happy our.",
+        "bio": "Recognize another soldier first. Hotel half staff care kitchen. Send keep billion take Mr probably all."
+    },
+    "currency": [
+        "SCR",
+        "Seychellois rupee"
+    ]
+}
